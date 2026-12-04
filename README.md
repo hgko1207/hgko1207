@@ -81,11 +81,11 @@ motto:    "맡은 일에 책임감을, 새 기술엔 거부감 없이."
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [claude-mem 설치 전에 볼 5가지, Claude Code 기본 메모리와 다른 점](https://hgko-dev.tistory.com/680) <sub>2026-12-04</sub>
 - [Playwright MCP 설치와 사용법: Playwright CLI와 비교해 고르기](https://hgko-dev.tistory.com/679) <sub>2026-12-01</sub>
 - [Claude Code 게임 만들기: Game Studios 템플릿으로 동물 퀴즈 만들고 막힌 5곳](https://hgko-dev.tistory.com/678) <sub>2026-11-30</sub>
 - [Claude Code 앱 디자인 레퍼런스, 디자인 시스템 5곳으로 받은 시안 7개](https://hgko-dev.tistory.com/677) <sub>2026-11-27</sub>
 - [클로드 코드 하네스 정리법: 안 쓰는 스킬 골라 끄는 기준 3가지](https://hgko-dev.tistory.com/676) <sub>2026-11-26</sub>
-- [Chrome DevTools MCP로 웹 속도와 오류 검사 (Claude Code)](https://hgko-dev.tistory.com/675) <sub>2026-11-24</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
