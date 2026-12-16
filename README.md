@@ -81,11 +81,11 @@ motto:    "맡은 일에 책임감을, 새 기술엔 거부감 없이."
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [네이버 버드 AI 비서, 쓰는 조건과 맡길 수 있는 일](https://hgko-dev.tistory.com/690) <sub>2026-12-16</sub>
 - [무료 서버 배포 사이트 6곳 비교 (정적 사이트, 백엔드, DB 어디에 올릴까)](https://hgko-dev.tistory.com/689) <sub>2026-12-15</sub>
 - [GPT-6.3 Astra 정리: 6.2에서 바뀐 4가지, Claude와 작업 비용 비교](https://hgko-dev.tistory.com/688) <sub>2026-12-14</sub>
 - [클로드 듀엣 사용법: 켜는 법, 해 주는 일, 끄는 법](https://hgko-dev.tistory.com/687) <sub>2026-12-13</sub>
 - [깃허브 오픈소스로 돈 벌기, 도구 6개 라이선스와 가격 확인](https://hgko-dev.tistory.com/686) <sub>2026-12-12</sub>
-- [메타 뮤즈 권한 설정 (커넥터별 허용과 묻기, 결제 승인)](https://hgko-dev.tistory.com/685) <sub>2026-12-11</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
