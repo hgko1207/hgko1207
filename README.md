@@ -81,11 +81,11 @@ motto:    "맡은 일에 책임감을, 새 기술엔 거부감 없이."
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Claude Code Atlas 플러그인 사용법 (저장소 구조와 바뀐 곳을 한 화면에)](https://hgko-dev.tistory.com/692) <sub>2026-12-18</sub>
 - [나노바나나 3 사용법: 그림 한 장을 배경, 물체, 글자로 나누기](https://hgko-dev.tistory.com/691) <sub>2026-12-17</sub>
 - [네이버 버드 AI 비서, 쓰는 조건과 맡길 수 있는 일](https://hgko-dev.tistory.com/690) <sub>2026-12-16</sub>
 - [무료 서버 배포 사이트 6곳 비교 (정적 사이트, 백엔드, DB 어디에 올릴까)](https://hgko-dev.tistory.com/689) <sub>2026-12-15</sub>
 - [GPT-6.3 Astra 정리: 6.2에서 바뀐 4가지, Claude와 작업 비용 비교](https://hgko-dev.tistory.com/688) <sub>2026-12-14</sub>
-- [클로드 듀엣 사용법: 켜는 법, 해 주는 일, 끄는 법](https://hgko-dev.tistory.com/687) <sub>2026-12-13</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
