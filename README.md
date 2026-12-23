@@ -81,11 +81,11 @@ motto:    "맡은 일에 책임감을, 새 기술엔 거부감 없이."
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Opus 5.6 정리: 가격은 그대로, Claude Code에서 다시 맞출 설정 2가지](https://hgko-dev.tistory.com/696) <sub>2026-12-23</sub>
 - [협업, 협찬 문의](https://hgko-dev.tistory.com/pages/%ED%98%91%EC%97%85-%ED%98%91%EC%B0%AC-%EB%AC%B8%EC%9D%98) <sub>2026-12-22</sub>
 - [Claude Sheets 사용법: 채팅 옆 스프레드시트, 클로드 엑셀 추가 기능과 차이](https://hgko-dev.tistory.com/694) <sub>2026-12-21</sub>
 - [클로드 듀엣 사용 후기, 메일 말고 맡겨 본 일 5가지](https://hgko-dev.tistory.com/693) <sub>2026-12-20</sub>
 - [Claude Code Atlas 플러그인 사용법 (저장소 구조와 바뀐 곳을 한 화면에)](https://hgko-dev.tistory.com/692) <sub>2026-12-18</sub>
-- [나노바나나 3 사용법: 그림 한 장을 배경, 물체, 글자로 나누기](https://hgko-dev.tistory.com/691) <sub>2026-12-17</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
