@@ -81,11 +81,11 @@ motto:    "맡은 일에 책임감을, 새 기술엔 거부감 없이."
 
 ### 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [제미나이 사용법: 손그림을 앱으로 바꾸기 등 무료로 해 볼 4가지](https://hgko-dev.tistory.com/701) <sub>2026-12-30</sub>
 - [Orca 사용법, 클로드 코드 3개에 나눠 시키니 1개보다 느렸다](https://hgko-dev.tistory.com/700) <sub>2026-12-29</sub>
 - [im-not-ai 사용법 (한글 글의 AI 말투를 고치는 클로드 스킬)](https://hgko-dev.tistory.com/699) <sub>2026-12-28</sub>
 - [구글 안티그래비티 모바일 사용법: PC를 꺼도 폰으로 코딩 맡기기](https://hgko-dev.tistory.com/698) <sub>2026-12-27</sub>
 - [HyperFrames 사용법, AI가 짠 HTML로 쇼츠 9편 렌더하며 생긴 문제 4가지](https://hgko-dev.tistory.com/697) <sub>2026-12-24</sub>
-- [Opus 5.6 정리: 가격은 그대로, Claude Code에서 다시 맞출 설정 2가지](https://hgko-dev.tistory.com/696) <sub>2026-12-23</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
